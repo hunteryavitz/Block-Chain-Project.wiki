@@ -26,7 +26,26 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 
 ```
    {
+      "id": 1001,
+      "previousHash": "xyz-123-#$%",
+      "timeStamp": "2023-05-28 12:00:00",
+      "payload": {
+         "id": 101,
+         "data": {
+            "orders": [
+               {
+                  "id": 1,
+                  "type": "PURCHASE",
+                  "
+   
 
+
+
+
+          }
+
+
+      }
    }
 ```
 
