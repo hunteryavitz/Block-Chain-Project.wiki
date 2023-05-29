@@ -27,6 +27,7 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 ```
    {
       "id": 1001,
+      "index": 1,
       "previousHash": "abc-123-xyz",
       "hash": "abc-123-xyz",
       "timeStamp": "2023-05-28 12:00:00",
@@ -49,7 +50,7 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
                },
                {
                   "id": 2,
-                  "type": "PURCHASE",
+                  "type": "CONTRACT",
                   "items": [
                      {}, {}, {}
                   ],
@@ -57,12 +58,12 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
                      {}, {}, {}
                   ],
                   "timeStamp": "2023-05-29 12:00:00",
-                  "status": "pending",
+                  "status": "shipped",
                   "total": 10000
                },
                {
                   "id": 3,
-                  "type": "PURCHASE",
+                  "type": "RETURN",
                   "items": [
                      {}, {}, {}
                   ],
@@ -70,7 +71,7 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
                      {}, {}, {}
                   ],
                   "timeStamp": "2023-05-29 12:00:00",
-                  "status": "pending",
+                  "status": "delivered",
                   "total": 10000
                }
             ]
