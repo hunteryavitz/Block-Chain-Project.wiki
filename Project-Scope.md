@@ -26,52 +26,190 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 
 ```
    {
-      "id": 1001,
+      "id": 1,
       "index": 1,
       "previousHash": "abc-123-xyz",
       "hash": "abc-123-xyz",
       "timeStamp": "2023-05-28 12:00:00",
       "payload": {
-         "id": 101,
+         "id": 10,
          "data": {
             "orders": [
                {
-                  "id": 1,
+                  "id": 100,
                   "type": "PURCHASE",
                   "items": [
-                     {}, {}, {}
+                     {
+                        "id": 1000,
+                        "name": "widget",
+                        "description": "really neat widget",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 2000,
+                        "name": "thingy",
+                        "description": "really cool thingy",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 3000,
+                        "name": "stuff",
+                        "description": "really awesome stuff",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "back ordered"
+                     }
                   ],
                   "services": [
-                     {}, {}, {}
+                     {
+                        "id": 4000,
+                        "name": "great service",
+                        "description": "really great service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 5000,
+                        "name": "good service",
+                        "description": "really good service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 6000,
+                        "name": "fun service",
+                        "description": "really fun service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "discounted"
+                     },
                   ],
                   "timeStamp": "2023-05-29 12:00:00",
                   "status": "pending",
                   "total": 10000
                },
                {
-                  "id": 2,
-                  "type": "CONTRACT",
+                  "id": 200,
+                  "type": "PURCHASE",
                   "items": [
-                     {}, {}, {}
+                     {
+                        "id": 1000,
+                        "name": "widget",
+                        "description": "really neat widget",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 2000,
+                        "name": "thingy",
+                        "description": "really cool thingy",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 3000,
+                        "name": "stuff",
+                        "description": "really awesome stuff",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "back ordered"
+                     }
                   ],
                   "services": [
-                     {}, {}, {}
+                     {
+                        "id": 4000,
+                        "name": "great service",
+                        "description": "really great service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 5000,
+                        "name": "good service",
+                        "description": "really good service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 6000,
+                        "name": "fun service",
+                        "description": "really fun service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "discounted"
+                     },
                   ],
                   "timeStamp": "2023-05-29 12:00:00",
-                  "status": "shipped",
+                  "status": "pending",
                   "total": 10000
                },
                {
-                  "id": 3,
-                  "type": "RETURN",
+                  "id": 300,
+                  "type": "PURCHASE",
                   "items": [
-                     {}, {}, {}
+                     {
+                        "id": 1000,
+                        "name": "widget",
+                        "description": "really neat widget",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 2000,
+                        "name": "thingy",
+                        "description": "really cool thingy",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 3000,
+                        "name": "stuff",
+                        "description": "really awesome stuff",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "back ordered"
+                     }
                   ],
                   "services": [
-                     {}, {}, {}
+                     {
+                        "id": 4000,
+                        "name": "great service",
+                        "description": "really great service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 5000,
+                        "name": "good service",
+                        "description": "really good service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "available"
+                     },
+                     {
+                        "id": 6000,
+                        "name": "fun service",
+                        "description": "really fun service",
+                        "price": 1000,
+                        "quantity": 10,
+                        "status": "discounted"
+                     },
                   ],
                   "timeStamp": "2023-05-29 12:00:00",
-                  "status": "delivered",
+                  "status": "pending",
                   "total": 10000
                }
             ]
