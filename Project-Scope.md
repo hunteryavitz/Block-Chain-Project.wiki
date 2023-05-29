@@ -36,15 +36,35 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
                {
                   "id": 1,
                   "type": "PURCHASE",
-                  "
-   
-
-
-
-
-          }
-
-
+                  "items": [
+                     {}, {}, {}
+                  ],
+                  "services": [
+                     {}, {}, {}
+                  ]
+               },
+               {
+                  "id": 2,
+                  "type": "CONTRACT",
+                  "items": [
+                     {}, {}, {}
+                  ],
+                  "services": [
+                     {}, {}, {}
+                  ]
+               },
+               {
+                  "id": 3,
+                  "type": "RETURN",
+                  "items": [
+                     {}, {}, {}
+                  ],
+                  "services": [
+                     {}, {}, {}
+                  ]
+               }
+            ]
+         }
       }
    }
 ```
