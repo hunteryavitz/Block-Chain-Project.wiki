@@ -33,6 +33,7 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
       "timeStamp": "2023-05-28 12:00:00",
       "payload": {
          "id": 10,
+         "timeStamp": "2023-05-27 12:00:00",
          "data": {
             "orders": [
                {
