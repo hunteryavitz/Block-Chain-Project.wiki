@@ -20,9 +20,11 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 
 ## Back End
 
-### Transaction
+### Block Transaction
 
-### Block
+---
+
+![block-transaction](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-transaction.png)
 
 ```
    {
@@ -229,10 +231,45 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
    }
 ```
 
-### Block Chain
+### Index
+
+### Previous Hash
+
+### Hash
+
+### Timestamp
+
+### Payload
+
+---
+
+![block-payload](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-payload.png)
+
+### Data
+
+---
+
+![block-data](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-data.png)
 
 ### Order
 
-### Chain of Custody
+---
+
+![block-order](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-order.png)
 
 ### Item
+
+---
+
+![block-item](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-item.png)
+
+### Service
+
+---
+
+![block-service](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-service.png)
+
+### Chain of Custody
+
+
+### Block Chain
