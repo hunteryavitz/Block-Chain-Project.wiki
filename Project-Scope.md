@@ -94,7 +94,9 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
                   ],
                   "timeStamp": "2023-05-29 12:00:00",
                   "status": "pending",
-                  "total": 10000
+                  "itemsTotal": 30000,
+                  "servicesTotal": 30000,
+                  "total": 60000
                },
                {
                   "id": 2000,
@@ -153,7 +155,9 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
                   ],
                   "timeStamp": "2023-05-29 12:00:00",
                   "status": "pending",
-                  "total": 10000
+                  "itemsTotal": 30000,
+                  "servicesTotal": 30000,
+                  "total": 60000
                },
                {
                   "id": 3000,
@@ -212,7 +216,9 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
                   ],
                   "timeStamp": "2023-05-29 12:00:00",
                   "status": "pending",
-                  "total": 10000
+                  "itemsTotal": 30000,
+                  "servicesTotal": 30000,
+                  "total": 60000
                }
             ],
             "messages": [],
