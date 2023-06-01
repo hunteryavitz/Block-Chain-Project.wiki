@@ -137,7 +137,7 @@ The [order](#order) has the following properties:
 - [items](#item)
 - [services](#service)
 
-![block-order](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-order.png)
+![block-order](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-order.pn)
 
 ### Item
 
