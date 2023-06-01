@@ -2,7 +2,7 @@
 
 ## Flow
 
-A [transaction](#transaction), the act of adding a [block](#block) to the [block chain](#block-chain), will contain some collection of [orders](#order) which represent the [chain of custody](#chain-of-custody) for some [item](#item) type.
+A [block transaction](#block-transaction), the act of adding a [block](#block) to the [block chain](#block-chain), will contain some collection of [orders](#order) which represent the [chain of custody](#chain-of-custody) for some [item](#item) or [service](#service) type.
 
 The process of adding a [block](#block) to the [block chain](#block-chain) is managed by the [back end](back-end).  
 
@@ -11,8 +11,6 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 ![components](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-component-overview.png)
 
 ## Behaviors
-
-
 
 ## Front End
 
@@ -25,6 +23,62 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 ---
 
 ![block-transaction](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-transaction.png)
+
+### Index
+
+---
+
+The [index](#index) represents the position of the [block transaction](#block-transaction) in the [block chain](#block-chain).
+
+### Previous Hash
+
+---
+
+The [previous hash](#previous-hash) holds the [hash](#hash) value of the previous [block transaction](#block-transaction).
+
+### Hash
+
+---
+
+The [hash](#hash) value is the functional output of some estab
+
+### Timestamp
+
+### Payload
+
+---
+
+![block-payload](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-payload.png)
+
+### Data
+
+---
+
+![block-data](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-data.png)
+
+### Order
+
+---
+
+![block-order](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-order.png)
+
+### Item
+
+---
+
+![block-item](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-item.png)
+
+### Service
+
+---
+
+![block-service](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-service.png)
+
+### Block
+
+---
+
+*see [block transaction](block-transaction) for more detail.*
 
 ```
    {
@@ -231,45 +285,12 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
    }
 ```
 
-### Index
 
-### Previous Hash
-
-### Hash
-
-### Timestamp
-
-### Payload
-
----
-
-![block-payload](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-payload.png)
-
-### Data
-
----
-
-![block-data](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-data.png)
-
-### Order
-
----
-
-![block-order](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-order.png)
-
-### Item
-
----
-
-![block-item](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-item.png)
-
-### Service
-
----
-
-![block-service](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-service.png)
 
 ### Chain of Custody
 
+---
 
 ### Block Chain
+
+---
