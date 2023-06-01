@@ -22,6 +22,8 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 
 ---
 
+The [block transaction](#block-transaction) represents the [block](#block) to be added to the [block chain](#block-chain).
+
 ![block-transaction](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-transaction.png)
 
 ### Index
@@ -40,13 +42,24 @@ The [previous hash](#previous-hash) holds the [hash](#hash) value of the previou
 
 ---
 
-The [hash](#hash) value is the functional output of some estab
+The [hash](#hash) value is the **hash** functional output of the following [block](#block) properties:
 
-### Timestamp
+- [index](#index)
+- [timestamp](#timestamp)
+- [data](#data)
+- [previous hash](#previous-hash)
+
+### Timestamp Block
+
+---
+
+The [timestamp](#timestamp-block) marks the date and time of the [block](#block) creation.
 
 ### Payload
 
 ---
+
+The [payload](#payload) holds the [data](#data) to be stored to the [block chain](#block-chain).
 
 ![block-payload](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-payload.png)
 
@@ -54,11 +67,15 @@ The [hash](#hash) value is the functional output of some estab
 
 ---
 
+The [data](#data) holds the [order](#order) list to be stored to the [block chain](#block-chain).
+
 ![block-data](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-data.png)
 
 ### Order
 
 ---
+
+The [order](#order) is a collection of [items](#item) and / or [services](#service) to be stored to the [block chain](#block-chain).
 
 ![block-order](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-order.png)
 
@@ -66,9 +83,13 @@ The [hash](#hash) value is the functional output of some estab
 
 ---
 
+The [item](#item) represents some item type, such as inventory, retail, or wholesale.
+
 ![block-item](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-item.png)
 
 ### Service
+
+The [service](#service) represents some service type, such as clean up, construction, or delivery.
 
 ---
 
@@ -284,8 +305,6 @@ The [hash](#hash) value is the functional output of some estab
       }
    }
 ```
-
-
 
 ### Chain of Custody
 
