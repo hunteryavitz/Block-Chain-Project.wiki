@@ -24,13 +24,34 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 
 The [block transaction](#block-transaction) represents the [block](#block) to be added to the [block chain](#block-chain).
 
+The [block transaction](#block-transaction) has the following properties:
+
+- [id](#id-block-transaction)
+- [index](#index)
+- [timestamp](#timestamp-block-transaction)
+- [previous hash](#previous-hash)
+- [hash](#hash)
+
+
 ![block-transaction](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-transaction.png)
+
+### ID Block Transaction
+
+---
+
+The [ID](#id-block-transaction) is the unique identifier for the [block transaction](#block-transaction).
 
 ### Index
 
 ---
 
 The [index](#index) represents the position of the [block transaction](#block-transaction) in the [block chain](#block-chain).
+
+### Timestamp Block Transaction
+
+---
+
+The [timestamp](#timestamp-block) marks the date and time of the [block](#block) creation.
 
 ### Previous Hash
 
@@ -49,19 +70,31 @@ The [hash](#hash) value is the **hash** functional output of the following [bloc
 - [data](#data)
 - [previous hash](#previous-hash)
 
-### Timestamp Block
-
----
-
-The [timestamp](#timestamp-block) marks the date and time of the [block](#block) creation.
-
 ### Payload
 
 ---
 
 The [payload](#payload) holds the [data](#data) to be stored to the [block chain](#block-chain).
 
+The [payload](#payload) has the following properties:
+
+- [id](#id-payload)
+- [timestamp](#timestamp-payload)
+- [data](#data)
+
 ![block-payload](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-payload.png)
+
+### ID Payload
+
+---
+
+The [ID](#id-payload) is the unique identifier for the [payload](#payload).
+
+### Timestamp Payload
+
+---
+
+The [timestamp](#timestamp-payload) marks the date and time of the [payload](#payload) creation.
 
 ### Data
 
@@ -69,13 +102,40 @@ The [payload](#payload) holds the [data](#data) to be stored to the [block chain
 
 The [data](#data) holds the [order](#order) list to be stored to the [block chain](#block-chain).
 
+The [data](#data) has the following properties:
+
+- [id](#id-data)
+- [timestamp](#timestamp-data)
+- [orders](#order)
+
 ![block-data](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-data.png)
+
+### ID Data
+
+---
+
+The [ID](#id-data) is the unique identifier for the [data](#data).
+
+### Timestamp Data
+
+---
+
+The [timestamp](#timestamp-data) marks the date and time of the [data](#data) creation.
 
 ### Order
 
 ---
 
 The [order](#order) is a collection of [items](#item) and / or [services](#service) to be stored to the [block chain](#block-chain).
+
+The [order](#order) has the following properties:
+
+- [id](#id-order)
+- [timestamp](#timestamp-order)
+- [type](#type)
+- [status](#status)
+- [items](#item)
+- [services](#service)
 
 ![block-order](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-order.png)
 
