@@ -99,7 +99,9 @@ The [service](#service) represents some service type, such as clean up, construc
 
 ---
 
-*see [block transaction](block-transaction) for more detail.*
+**Example of a [block transaction](#block-transaction)**
+
+*See [block transaction](block-transaction) for more detail.*
 
 ```
    {
