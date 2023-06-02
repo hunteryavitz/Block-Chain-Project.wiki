@@ -31,7 +31,7 @@ The [block transaction](#block-transaction) has the following properties:
 - [timestamp](#timestamp-block-transaction)
 - [previous hash](#previous-hash)
 - [hash](#hash)
-
+- [payload](#payload)
 
 ![block-transaction](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-transaction.png)
 
