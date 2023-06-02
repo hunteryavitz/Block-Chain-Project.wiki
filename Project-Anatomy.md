@@ -1,22 +1,28 @@
-# Project Anatomy
-
-## Overview
+# Overview
 
 A [block transaction](#block-transaction) is the act of adding a [block](#block) to the [block chain](#block-chain).  This will contain some collection of [orders](#order) which represent the [chain of custody](#chain-of-custody) for some [item](#item) or [service](#service) type.
 
 The process of adding a [block](#block) to the [block chain](#block-chain) is managed by the [back end](back-end).  
 
-## Components
+# Components
 
 ![components](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-component-overview.png)
 
-## Behaviors
+# Behaviors
 
-## Front End
+# Front End
 
-### UI
+## UI
 
-## Back End
+### Admin Panel
+
+### Merchant Portal
+
+### Mobile Client
+
+# Back End
+
+## Block Chain
 
 ### Block Transaction
 
@@ -391,6 +397,3 @@ The [service](#service) has the following properties:
 
 ---
 
-### Block Chain
-
----
