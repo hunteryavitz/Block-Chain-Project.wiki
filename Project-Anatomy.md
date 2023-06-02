@@ -1,8 +1,8 @@
-# Project Scope
+# Project Anatomy
 
-## Flow
+## Overview
 
-A [block transaction](#block-transaction), the act of adding a [block](#block) to the [block chain](#block-chain), will contain some collection of [orders](#order) which represent the [chain of custody](#chain-of-custody) for some [item](#item) or [service](#service) type.
+A [block transaction](#block-transaction) is the act of adding a [block](#block) to the [block chain](#block-chain).  This will contain some collection of [orders](#order) which represent the [chain of custody](#chain-of-custody) for some [item](#item) or [service](#service) type.
 
 The process of adding a [block](#block) to the [block chain](#block-chain) is managed by the [back end](back-end).  
 
@@ -145,12 +145,31 @@ The [order](#order) has the following properties:
 
 The [item](#item) represents some item type, such as inventory, retail, or wholesale.
 
+The [item](#item) has the following properties:
+
+- [id](#id-item)
+- [name](#name-item)
+- [description](#description-item)
+- [quantity](#quantity-item)
+- [price](#price-item)
+- [status](#status-item)
+
 ![block-item](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-item.png)
 
 ### Service
 
 The [service](#service) represents some service type, such as clean up, construction, or delivery.
 
+The [service](#service) has the following properties:
+
+- [id](#id-service)
+- [name](#name-service)
+- [description](#description-service)
+- [quantity](#quantity-service)
+- [price](#price-service)
+- [status](#status-service)
+
+\
 ---
 
 ![block-service](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-service.png)
