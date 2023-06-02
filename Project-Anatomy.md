@@ -175,7 +175,6 @@ The [service](#service) has the following properties:
 - [price](#price-service)
 - [status](#status-service)
 
-\
 ---
 
 ![block-service](https://github.com/hunteryavitz/Block-Chain-Project/blob/main/docs/block-chain-block-anatomy-service.png)
